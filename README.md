@@ -19,12 +19,11 @@ This project automates the checkout process on [SauceDemo](https://www.saucedemo
 ## Setup Instructions
 
 1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/automated-test-suite.git
-cd automated-test-suite
+
+git clone https://github.com/EngRawanSaleh/Test-Suite-for-Sauce-Labs-Demo
 
 2. **Install dependencies**
-```bash
+
 npm install
 npm install -D @playwright/test
 
